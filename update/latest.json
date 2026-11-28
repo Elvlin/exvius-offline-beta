@@ -1,16 +1,9 @@
 {
   "schema": 1,
-  "revision": 37,
-  "version": "2026.11.28.36",
+  "revision": 38,
+  "version": "2026.11.29.38",
   "minAppVersionCode": 9132,
   "packs": [
-    {
-      "id": "client-assets",
-      "url": "https://github.com/Elvlin/exvius-offline-beta/releases/download/data-r36/exvius-client-assets-r36.zip",
-      "size": 108813551,
-      "unpackedSize": 108813395,
-      "sha256": "abaf270a5bf88333522df667d49de1258b0148898fcf5fcb6373916a4905b382"
-    },
     {
       "id": "data-001",
       "url": "https://github.com/Elvlin/exvius-offline-beta/releases/download/data-r20/exvius-data-001-r20.zip",
@@ -213,11 +206,18 @@
       "size": 108465,
       "unpackedSize": 963743,
       "sha256": "e25218e0876fc873f4372863cd03f87978ec3a6bc0ab8d93f157f84a4f86fd71"
+    },
+    {
+      "id": "client-assets",
+      "url": "https://github.com/Elvlin/exvius-offline-beta/releases/download/data-r38/exvius-story-recovery-r38.zip",
+      "size": 132564745,
+      "unpackedSize": 136300621,
+      "sha256": "93bec520e1aef6e7b1a9897eeb028c4039d06e0c452190a4114ce90fe81f7405"
     }
   ],
-  "downloadBytes": 21357650438,
-  "installedBytes": 22507010739,
-  "files": 14631,
+  "downloadBytes": 21381401632,
+  "installedBytes": 22534497965,
+  "files": 14746,
   "app": {
     "version": "0.1.92",
     "versionName": "offline.92",
