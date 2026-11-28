@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 36,
+  "revision": 37,
   "version": "2026.11.28.36",
   "minAppVersionCode": 9132,
   "packs": [
@@ -206,10 +206,17 @@
       "size": 219757753,
       "unpackedSize": 876514780,
       "sha256": "1feb18104cdc00ca677c9b24c56e9cf60646856ad9a27b60cb63624fe816737a"
+    },
+    {
+      "id": "story-town-maps-r37",
+      "url": "https://github.com/Elvlin/exvius-offline-beta/releases/download/data-r37/exvius-story-town-maps-r37.zip",
+      "size": 108465,
+      "unpackedSize": 963743,
+      "sha256": "e25218e0876fc873f4372863cd03f87978ec3a6bc0ab8d93f157f84a4f86fd71"
     }
   ],
-  "downloadBytes": 21357541973,
-  "installedBytes": 22506046996,
+  "downloadBytes": 21357650438,
+  "installedBytes": 22507010739,
   "files": 14631,
   "app": {
     "version": "0.1.92",
