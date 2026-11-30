@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 40,
-  "version": "2026.11.30.40",
+  "revision": 41,
+  "version": "2026.11.30.41",
   "minAppVersionCode": 9134,
   "packs": [
     {
@@ -220,11 +220,18 @@
       "size": 1224661698,
       "unpackedSize": 1814355543,
       "sha256": "d4a4ff5fb3a9c47cb1d8b66d9f7c82c86997d524703115b816fd9a4ca3967046"
+    },
+    {
+      "id": "reference-recovery-r41",
+      "url": "https://github.com/Elvlin/exvius-offline-beta/releases/download/data-r41/exvius-reference-recovery-r41.zip",
+      "size": 78098366,
+      "unpackedSize": 218797556,
+      "sha256": "a8b96020584260af95f4eec6b09a01d962537ec186e99b376e009bcf2c6de135"
     }
   ],
-  "downloadBytes": 22606063330,
-  "installedBytes": 24348853508,
-  "files": 15448,
+  "downloadBytes": 22684161696,
+  "installedBytes": 24567651064,
+  "files": 15514,
   "app": {
     "version": "0.2.0",
     "versionName": "offline.2.0",
