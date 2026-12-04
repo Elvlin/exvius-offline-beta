@@ -1,0 +1,22 @@
+## Exvius Offline v0.2.3 Beta
+
+- **Step-Up Summons:** Completing a track replaces Summon with **Reset Step-Up**. Spend **5,000 Lapis** to reopen that track at Step 1. The Rewards panel shows reward quantities.
+- **Promo Units Summon:** Added a permanent summon for 12 promotional units, including the original Reberta, Duran, and Angela.
+- **Plot Waiting in the Snowfield:** Reopened all five stages. First clears award tickets for the event summon, which includes Chaos Bismarck.
+- **Dark Visions:** Corrected how damage taken, KOs, weakness hits, and chains contribute to your score. Earn **Hell Ice Emperor Vlad** at **3,400,000 points** in Round 24.
+- **Dark Visions JP rounds:** Restored original Japanese battles and their milestone rewards. Open the Dark Visions group in the Vortex and look for the JP round numbers.
+- The **Skin** tab now shows available appearances for eligible units and keeps your choice after restarting the game.
+- Both **Mana Mystery** listings now award Candy on repeat clears.
+- **Necron** now grants **Growing Fear of Death** as his Super Trust Master Reward. His trust ability activates when he equips it.
+- Restored 186 missing offers across 10 **Vortex Exchange Shops**.
+- **Vortex banners:** Mystery of the Dollhouse has an English banner, and its opening chapter awards Jan-Pinyon. Giant Weapon Modeled After Gods and Calamity of Ardra also have English banners.
+- **Chamber of Riches:** Every clear now awards Gil, from 45,000 on Beginner to 270,000 on Elite.
+- **Home:** The carousel icons have idle animations. In December, Home features a snowy courtyard, falling snow, glowing lights, and holiday music. A track selected through a **Vision Card** takes priority.
+- **Unit EXP:** Lovely Katy, Popstar Katy, and Immortal Flame Katy can now level past 100. Previously earned EXP is applied the next time they gain EXP.
+- **Trust Passives and fragments:** Fixed seven Trust Passives that checked the wrong equipment. Corrected fragment rewards for Grim Lord Sakura, Blade of Vengeance Ibara, and Kira.
+- **Enhancement points:** The conversion screen processes eligible materials immediately. Fused Pots and Doors keep their earned boosts when converted, including earned Limit Burst EXP.
+- **Expeditions:** Fixed invalid recruited-unit entries that could reach the Expedition screen. Existing expeditions keep their timers and rewards.
+- **Bug reports:** Report ZIPs now include your current campaign save when available.
+- **Adventurer Crests:** Complete 143 story quests across four seasons to earn 88 units, awakening materials for the original story units, and 23 reward tiers. Use **Claim All** at the top to collect available rewards for the selected season. The final Season 4 quest awards Rain & Lasswell.
+- **Chain families:** 132 more skills show their chain-family badges, including Emblem of Roto skills and awakened abilities.
+- **EXVIUS Points:** Every 1,000 Lapis spent earns one point. Smaller purchases carry over toward the next point. Milestone rewards arrive in Mail.

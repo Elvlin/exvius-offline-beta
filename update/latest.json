@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 43,
-  "version": "2026.12.01.42",
-  "minAppVersionCode": 9134,
+  "revision": 44,
+  "version": "2026.12.03.44",
+  "minAppVersionCode": 9137,
   "packs": [
     {
       "id": "data-001",
@@ -241,17 +241,24 @@
       "size": 198466441,
       "unpackedSize": 382811821,
       "sha256": "c650da684ee3accda85f068fedbdf798a96ba7e4828c5bebfbccf9fc101443a8"
+    },
+    {
+      "id": "content-r44",
+      "url": "https://github.com/Elvlin/exvius-offline-beta/releases/download/data-r44/exvius-content-r44.zip",
+      "size": 283723996,
+      "unpackedSize": 735736836,
+      "sha256": "87d8a5c019b2b177269ef7cd40f4821400c1dd0ae1002e6cb0cfeeeb5d644d4b"
     }
   ],
-  "downloadBytes": 22921187473,
-  "installedBytes": 24991681172,
-  "files": 15522,
+  "downloadBytes": 23204911469,
+  "installedBytes": 25727418008,
+  "files": 15593,
   "app": {
-    "version": "0.2.2",
-    "versionName": "offline.2.2",
-    "versionCode": 9136,
-    "url": "https://github.com/Elvlin/exvius-offline-beta/releases/download/v0.2.2/exvius-offline-v0.2.2-beta.apk",
-    "size": 41893080,
-    "sha256": "6a07a42688b687aef481bba2c482f40b2b2db2f8211e8154e92eda111452707a"
+    "version": "0.2.3",
+    "versionName": "offline.2.3",
+    "versionCode": 9137,
+    "url": "https://github.com/Elvlin/exvius-offline-beta/releases/download/v0.2.3/exvius-offline-v0.2.3-beta.apk",
+    "size": 42048728,
+    "sha256": "45dc1cc49029efb7ba79776819b9f6c21e40d1f4714663216de9b74cdfa8e7f5"
   }
 }
