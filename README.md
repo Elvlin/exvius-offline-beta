@@ -2,9 +2,9 @@
 
 **Beta builds of Exvius Offline for testing before they reach the main app.**
 
-**[Download the beta APK](https://github.com/Elvlin/exvius-offline-beta/releases/download/v0.2.7/exvius-offline-v0.2.4-beta.apk)**
+**[Download the beta APK](https://github.com/Elvlin/exvius-offline-beta/releases/download/v0.2.8/exvius-offline-v0.2.8-beta.apk)**
 
-[What changed in v0.2.7](https://github.com/Elvlin/exvius-offline-beta/releases/tag/v0.2.7)
+[What changed in v0.2.8](https://github.com/Elvlin/exvius-offline-beta/releases/tag/v0.2.8)
 
 Every new version comes here first. Once it is tested and confirmed working, it is released in the main app at [Elvlin/exvius-offline](https://github.com/Elvlin/exvius-offline).
 
@@ -12,9 +12,9 @@ This is an unofficial fan project. It is not affiliated with Square Enix or gumi
 
 ## Install
 
-1. [Download the beta APK](https://github.com/Elvlin/exvius-offline-beta/releases/download/v0.2.7/exvius-offline-v0.2.4-beta.apk) from the [release page](https://github.com/Elvlin/exvius-offline-beta/releases/tag/v0.2.7).
+1. [Download the beta APK](https://github.com/Elvlin/exvius-offline-beta/releases/download/v0.2.8/exvius-offline-v0.2.8-beta.apk) from the [release page](https://github.com/Elvlin/exvius-offline-beta/releases/tag/v0.2.8).
 2. Install it on an **Android 7.0 or newer phone with 64-bit ARM support**.
-3. Open it with an internet connection. A fresh install downloads about **21 GB** of game data. Allow about **24 GB of free space** for setup.
+3. Open it with an internet connection. A fresh install downloads about **24 GB** of game data. Allow about **24 GB of free space** for setup.
 
 The beta is a separate app (`com.exvius.vision.elvlin`). It installs beside the main app, keeps its own storage and its own saves, and updates only from this page.
 
